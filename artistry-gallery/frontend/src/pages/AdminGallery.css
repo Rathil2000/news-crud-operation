@@ -1,0 +1,219 @@
+/* ===== Admin Gallery Section ===== */
+.gallery {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.admin-header h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ===== Add Artwork Form ===== */
+.add-art-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.add-art-form input,
+.add-art-form textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.add-art-form input:focus,
+.add-art-form textarea:focus {
+  border-color: #007bff;
+}
+
+.add-art-form textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+.add-art-form .add-btn {
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-art-form .add-btn:hover {
+  background: #0056b3;
+}
+
+/* ===== Image Preview & Crop ===== */
+.crop-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.preview img {
+  max-width: 220px;
+  border-radius: 10px;
+  border: 2px solid #eee;
+}
+
+.preview button {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #eee;
+  color: #333;
+  transition: background 0.3s;
+}
+
+.preview button:hover {
+  background: #ddd;
+}
+
+.preview button svg {
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+/* ===== Gallery Grid ===== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  justify-items: start; /* ensures cards start from left */
+}
+
+/* ===== Art Card ===== */
+.art-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  max-width: 280px;
+}
+
+.art-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.art-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.art-card h3 {
+  font-size: 1.2rem;
+  margin: 5px 0;
+  color: #222;
+}
+
+.art-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.art-card .price {
+  font-weight: bold;
+  color: #007bff;
+  margin-top: 8px;
+}
+
+/* ===== Admin Actions ===== */
+.admin-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.delete-btn,
+.edit-btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #a71d2a;
+}
+
+.edit-btn {
+  background: #28a745;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #1c7c31;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .gallery {
+    padding: 15px;
+  }
+
+  .add-art-form {
+    padding: 15px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    justify-items: center;
+  }
+
+  .art-card {
+    max-width: 100%;
+  }
+}

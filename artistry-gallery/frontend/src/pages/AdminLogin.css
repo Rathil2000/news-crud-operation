@@ -1,0 +1,87 @@
+/* --- Form Container --- */
+.form-container {
+  min-height: 100vh; /* full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertically center */
+  align-items: center;     /* horizontally center */
+  background-color: #f7f7f7;
+  padding: 20px;
+}
+
+/* --- Form Heading --- */
+.form-container h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #222;
+  text-align: center;
+}
+
+/* --- Form Styles --- */
+.form-container form {
+  background-color: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* --- Input Fields --- */
+.form-container input {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-container input:focus {
+  border-color: #0077cc;
+  box-shadow: 0 0 6px rgba(0, 119, 204, 0.3);
+}
+
+/* --- Button Styles --- */
+.form-container button {
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #0077cc;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.form-container button:hover {
+  background-color: #005fa3;
+  transform: translateY(-2px);
+}
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+  .form-container form {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-container h2 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+  }
+
+  .form-container input, 
+  .form-container button {
+    font-size: 0.95rem;
+  }
+
+  .form-container form {
+    padding: 20px 15px;
+  }
+}
